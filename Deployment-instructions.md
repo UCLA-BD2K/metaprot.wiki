@@ -39,8 +39,8 @@ Check your project for a directory at src/main/resources/ebextensions. If it exi
 ## Deploying
 
 Follow these steps to deploy the application to ELB:
-1. In the command line, navigate to the root directory of the project, where you can see `pom.xml`.
-2. In your IDE/Text editor, navigate to pom.xml, and edit the packaging config to construct a WAR, as opposed to a JAR. The line should look like: `<packaging>war</packaging>`.
-3. run `mvn clean`
-4. run 'mvn package -P <maven-profile-name>', where `<maven-profile-name>` is the profile name you chose for your production profile.
-4. Assuming you have access to an AWS account and the application has been previously deployed to ELB, log into the online console and upload + deploy the WAR file as you would any other ELB application. If you are (re)creating a new ELB environment, then make sure to select Tomcat as the application environment. The other options are up to you but the default selections work just fine.
+* In the command line, navigate to the root directory of the project, where you can see `pom.xml`.
+* In your IDE/Text editor, navigate to pom.xml, and edit the packaging config to construct a WAR, as opposed to a JAR. The line should look like: `<packaging>war</packaging>`.
+* run `mvn clean`
+* run 'mvn package -P <maven-profile-name>', where `<maven-profile-name>` is the profile name you chose for your production profile.
+* Assuming you have access to an AWS account and the application has been previously deployed to ELB, log into the online console and upload + deploy the WAR file as you would any other ELB application. If you are (re)creating a new ELB environment, then make sure to select Tomcat as the application environment. The other options are up to you but the default selections work just fine.
