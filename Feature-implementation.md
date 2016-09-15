@@ -18,6 +18,6 @@ Here is a breakdown of the expected interaction with the MA feature, as well as 
 
 ***
 
-# Temporal Pattern Recognition Analysis
+##Temporal Pattern Recognition Analysis
 
-##Overview
+###Overview
