@@ -7,6 +7,7 @@
 2. You have forked a copy of the project locally.
 3. You have access to a command line terminal (Windows PowerShell is OK, but instructions will assume bash)
 4. You do not have R, Rserve, or Mongo installed. If you do, skip the appropriate steps.
+5. You have a /ssd2/metaprot folder on your filesystem with appropriate permissions for read and write.
 
 ***
 
@@ -25,7 +26,7 @@ spring.data.mongodb.port=27017
 db.mongo.dbname=metaprot
 
 task.scheduler.rserve.ports=...
-app.r.script.location=@r-script-location@ # from the Maven profile we set up
+app.r.script.location=@r-script-location@
 ```
 
 2. Create a Maven profile either in `pom.xml` (project root) or a `settings.xml` file located at `~/.m2/`, with the variable `r-script-location`. It should look something like:
