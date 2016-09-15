@@ -5,4 +5,4 @@ Metabolite analysis (MA) is a tool that allows users to upload time-series data 
 
 D3.js is used as the primary plotting library, with everything else being hand-written.
 
-See: 
+See: [implementation details](https://github.com/UCLA-BD2K/metaprot/wiki/Feature-implementation#metabolite-analysis-ma)
