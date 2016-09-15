@@ -35,7 +35,7 @@ app.r.script.location=@r-script-location@
 <profile>
    <id>profile-name</id>
    <properties>
-      <r-script-location>src/main/resources/</r-script-location>
+      <r-script-location>src/main/resources/R/scripts/</r-script-location>
    </properties>
 </profile>
 ```
