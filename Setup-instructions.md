@@ -12,7 +12,8 @@
 
 Steps:
 
-1. Create/modify an `application.properties` file at `src/main/resources/application.properties`. Fields must include at least: ```bash
+1. Create/modify an `application.properties` file at `src/main/resources/application.properties`. Fields must include at least: 
+```bash
 aws.access.key=...
 aws.secret.access.key=...
 aws.s3.bucketName=...
