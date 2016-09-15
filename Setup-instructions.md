@@ -45,7 +45,7 @@ app.r.script.location=@r-script-location@ # from the Maven profile we set up
 
 4. Install Mongo **(TEMPORARY)**. You can use Homebrew if on OSX, otherwise see the official [mongo docs](https://docs.mongodb.com/v3.0/installation/). Any version above 2.0 should work just fine.
 
-5. Start a Mongo service. OSX and Linux can do so by typing ```bash mongod```, possibly with `sudo`. 
+5. Start a Mongo service. If you have not already, create a location for Mongo to store its data: ```mkdir -p /data/db```. This is documented in the official docs linked in step 4. To start the process on OSX or Linux, type ```mongod```, possibly with `sudo`. 
 
 6. Install R. Again, OSX users can use Homebrew, else consult the official [R docs](https://www.r-project.org/). Building from source is OK. If not already, add the path to R to your system PATH.
 
