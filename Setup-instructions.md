@@ -39,6 +39,8 @@ app.r.script.location=@r-script-location@ # from the Maven profile we set up
 </profile>
 ```
 
+    Activate the profile (if on IntelliJ, go to Maven Projects and click the checkbox.
+
 3. At this point you should be able to run the Metaprot application from your IDE; do so, and as a test, head over to `localhost:<port>/metabolite-analysis` to check that the Web application itself is working.
 
 4. Install Mongo **(TEMPORARY)**. You can use Homebrew if on OSX, otherwise see the official [mongo docs](https://docs.mongodb.com/v3.0/installation/). Any version above 2.0 should work just fine.
