@@ -60,4 +60,4 @@ Rserve(args="--no-save --RS-port <port>")
 
 9. Now both your Mongo and Rserve processes are running. Head over to your IDE and edit your run configurations. For IntelliJ, this is at `Run->Edit Configurations...`. We need to tell your local version of Metaprot about where to find R, so add as an Environment Variable: `R_HOME=</path/to/R>`. Usually the value of `</path/to/R>` can be found by executing `R.home()` in the R shell. However, this can be manually found by looking at where the R executable file is (e.g. in Windows this is usually in `.../bin`. Save your changes.
 
-10. Now you should be able to run your program in your IDE, via embedded Tomcat. 
+10. Now you should be able to run Metaprot in your IDE, via embedded Tomcat. 
