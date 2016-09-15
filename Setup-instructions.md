@@ -32,7 +32,7 @@ app.r.script.location=@r-script-location@ # from the Maven profile we set up
 <profile>
    <id>profile-name</id>
    <properties>
-      <r-script-location>webapps/ROOT/WEB-INF/classes/R/scripts/</r-script-location>
+      <r-script-location>src/main/resources</r-script-location>
    </properties>
 </profile>
 ```
