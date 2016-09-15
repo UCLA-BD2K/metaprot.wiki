@@ -27,9 +27,10 @@ db.mongo.dbname=metaprot
 task.scheduler.rserve.ports=...
 app.r.script.location=@r-script-location@ # from the Maven profile we set up
 ```
+
 2. Create a Maven profile either in `pom.xml` (project root) or a `settings.xml` file located at `~/.m2/`, with the variable `r-script-location`. It should look something like:
 
-```xml
+    ```xml
 <profile>
    <id>profile-name</id>
    <properties>
@@ -37,6 +38,7 @@ app.r.script.location=@r-script-location@ # from the Maven profile we set up
    </properties>
 </profile>
 ```
+
 3. At this point you should be able to run the Metaprot application from your IDE; do so, and as a test, head over to `localhost:<port>/metabolite-analysis` to check that the Web application itself is working.
 
 4. Install Mongo **(TEMPORARY)**. You can use Homebrew if on OSX, otherwise see the official [mongo docs](https://docs.mongodb.com/v3.0/installation/). Any version above 2.0 should work just fine.
@@ -49,7 +51,7 @@ app.r.script.location=@r-script-location@ # from the Maven profile we set up
 
 8. Run an Rserve server process. Rserve bypasses the single-threaded limitation of R by exposing R as a TCP service. This way, multiple "servers" can exist and you can use any of them to run arbitrary R commands. Open a R shell if you have not already (type `R` in terminal), and run:
 
-```bash
+    ```bash
 library(Rserve)
 Rserve(args="--no-save --RS-port <port>")
 ```
