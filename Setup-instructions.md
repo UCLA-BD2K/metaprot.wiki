@@ -13,6 +13,7 @@
 Steps:
 
 1. Create/modify an `application.properties` file at `src/main/resources/application.properties`. Fields must include at least: 
+
 ```bash
 aws.access.key=...
 aws.secret.access.key=...
@@ -26,7 +27,6 @@ db.mongo.dbname=metaprot
 task.scheduler.rserve.ports=...
 app.r.script.location=@r-script-location@ # from the Maven profile we set up
 ```
-
 2. Create a Maven profile either in `pom.xml` (project root) or a `settings.xml` file located at `~/.m2/`, with the variable `r-script-location`. It should look something like:
 
 ```xml
