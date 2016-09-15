@@ -16,6 +16,7 @@ Here is a breakdown of the expected interaction with the MA feature, as well as 
 * The results are passed back to the front end, using Thymeleaf as the template engine.
 * The JavaScript modules and libraries (D3.js) now do their work to initialize and bind the necessary events.
 
+***
 
 # Temporal Pattern Recognition Analysis
 
