@@ -9,3 +9,4 @@ Metaprot is an online platform for the analysis and visualization of large, time
 * Maven
 * Thymeleaf
 * D3.js (for plotting)
+* R/Rserve
