@@ -7,4 +7,6 @@ D3.js is used as the primary plotting library, with everything else being hand-w
 
 See: [implementation details](https://github.com/UCLA-BD2K/metaprot/wiki/Feature-implementation#metabolite-analysis-ma)
 
+***
+
 ## Temporal Pattern Recognition Analysis 
