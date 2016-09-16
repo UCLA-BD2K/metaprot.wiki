@@ -33,13 +33,13 @@ app.r.script.location=@r-script-location@
 2. Create a Maven profile either in `pom.xml` (project root) or a `settings.xml` file located at `~/.m2/`, with the variable `r-script-location`. It should look something like:
 
     ```xml
-<profile>
-   <id>profile-name</id>
-   <properties>
-      <r-script-location>src/main/resources/R/scripts/</r-script-location>
-   </properties>
-</profile>
-```
+    <profile>
+       <id>profile-name</id>
+       <properties>
+          <r-script-location>src/main/resources/R/scripts/</r-script-location>
+       </properties>
+    </profile>
+    ```
 
     Activate the profile (if on IntelliJ, go to Maven Projects and click the checkbox.)
 
