@@ -28,7 +28,7 @@ spring.data.mongodb.port=27017
 db.mongo.dbname=metaprot
 
 task.scheduler.rserve.ports=...
-app.r.script.location=@r-script-location@ # from the Maven profile we set up
+app.r.script.location=@r-script-location@
 ```
 
 * ebextensions
