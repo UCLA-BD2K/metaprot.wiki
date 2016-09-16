@@ -8,6 +8,7 @@
 3. You have access to a command line terminal (Windows PowerShell is OK, but instructions will assume bash)
 4. You do not have R, Rserve, or Mongo installed. If you do, skip the appropriate steps.
 5. You have a /ssd2/metaprot folder on your filesystem with appropriate permissions for read and write.
+6. You have Maven installed and executable in your PATH.
 
 ***
 
