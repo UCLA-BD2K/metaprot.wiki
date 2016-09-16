@@ -17,7 +17,7 @@ Steps:
 1. Create/modify an `application.properties` file at `src/main/resources/application.properties`. Fields must include at least: 
 
     ```bash
-server.port=<port>
+server.port=...
 
 aws.access.key=...
 aws.secret.access.key=...
@@ -45,7 +45,7 @@ app.r.script.location=@r-script-location@
 
     Activate the profile (if on IntelliJ, go to Maven Projects and click the checkbox.)
 
-3. At this point you should be able to run the Metaprot application from your IDE; as a test, head over to `localhost:<port>/metabolite-analysis` to check that the Web application itself is working.
+3. At this point you should be able to run the Metaprot application from your IDE; as a test, head over to `localhost:<port>/metabolite-analysis` to check that the Web application itself is working. `<port>` refers to the value you had chosen in `application.properties` for `server.port`.
 
 4. Install Mongo **(TEMPORARY)**. You can use Homebrew if on OSX, otherwise see the official [mongo docs](https://docs.mongodb.com/v3.0/installation/). Any version above 2.0 should work just fine.
 
