@@ -8,14 +8,14 @@ Before deploying a new application to Elastic beanstalk (ELB), there are a numbe
 
 * settings.xml **OR** pom.xml. 
 You must have a Maven profile configuration with the correct value set for the `r-script-location` variable. For production (deployment to ELB), it should be equal to: 
-     ```xml
+```xml
       <profile>
          <id>profile-name</id>
          <properties>
            <r-script-location>webapps/ROOT/WEB-INF/classes/R/scripts/</r-script-location>
          </properties>
       </profile>
-     ```
+```
 * application.properties. You must have an application.properties file at `src/main/resources` with at least these fields filled out:
       ```bash
       aws.access.key=...
