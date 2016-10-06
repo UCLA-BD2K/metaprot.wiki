@@ -8,24 +8,24 @@ Before deploying a new application to Elastic beanstalk (ELB), there are a numbe
 
 * settings.xml **OR** pom.xml. 
 You must have a Maven profile configuration with the correct value set for the `r-script-location` variable. For production (deployment to ELB), it should be equal to: 
-   ```xml
-   <profile>
-      <id>profile-name</id>
-      <properties>
-         <r-script-location>webapps/ROOT/WEB-INF/classes/R/scripts/</r-script-location>
-      </properties>
-   </profile>
-   ```
+      ```xml
+      <profile>
+         <id>profile-name</id>
+         <properties>
+           <r-script-location>webapps/ROOT/WEB-INF/classes/R/scripts/</r-script-location>
+         </properties>
+      </profile>
+      ```
 * application.properties. You must have an application.properties file at `src/main/resources` with at least these fields filled out:
-```bash
-aws.access.key=...
-aws.secret.access.key=...
-aws.s3.bucketName=...
-aws.dynamo.endpoint=...
+      ```bash
+      aws.access.key=...
+      aws.secret.access.key=...
+      aws.s3.bucketName=...
+      aws.dynamo.endpoint=...
 
-task.scheduler.rserve.ports=...
-app.r.script.location=@r-script-location@
-```
+      task.scheduler.rserve.ports=...
+      app.r.script.location=@r-script-location@
+      ```
 
 * ebextensions
 Check your project for a directory at src/main/resources/ebextensions. If it exists then you are set, else ask one of the developers for a local copy.
