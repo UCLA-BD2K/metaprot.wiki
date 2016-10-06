@@ -14,8 +14,7 @@ Here is a breakdown of the expected interaction with the MA feature, as well as 
 * The REST call above returns some HTML to display to the user, either an error or success message with a link to the results page.
 * The user navigates to the result page, and the web controller contacts the database for the computed results.
 * The results are passed back to the front end, using Thymeleaf as the template engine.
-* The JavaScript modules and libraries (D3.js) now do their work to initialize and bind the necessary events.
-** Notable JS classes: DataSegregator.js for segregating the output from the server into significance groups, SVGPlot.js, handles all plotting and interactive events for the plot(s).
+* The JavaScript modules and libraries (D3.js) now do their work to initialize and bind the necessary events. Notable JS classes: DataSegregator.js for segregating the output from the server into significance groups, SVGPlot.js, handles all plotting and interactive events for the plot(s).
 
 ***
 
