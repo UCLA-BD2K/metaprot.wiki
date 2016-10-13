@@ -6,7 +6,7 @@
 1. You are using IntelliJ or another similar IDE.
 2. You have forked a copy of the project locally.
 3. You have access to a command line terminal (Windows PowerShell is OK, but instructions will assume bash)
-4. You do not have R, Rserve, or Mongo installed. If you do, skip the appropriate steps.
+4. You do not have R or Rserve. If you do, skip the appropriate steps.
 5. You have a /ssd2/metaprot folder on your filesystem with appropriate permissions for read and write.
 6. You have Maven installed and executable in your PATH.
 
@@ -43,15 +43,11 @@ app.r.script.location=@r-script-location@
 
 3. At this point you should be able to run the Metaprot application from your IDE; as a test, head over to `localhost:<port>/metabolite-analysis` to check that the Web application itself is working. `<port>` refers to the value you had chosen in `application.properties` for `server.port`.
 
-4. Install Mongo **(TEMPORARY)**. You can use Homebrew if on OSX, otherwise see the official [mongo docs](https://docs.mongodb.com/v3.0/installation/). Any version above 2.0 should work just fine.
+4. Install R. OSX users can use Homebrew, else consult the official [R docs](https://www.r-project.org/). Building from source is OK. If not already, add the path to R to your system PATH.
 
-5. Start a Mongo service. If you have not already, create a location for Mongo to store its data: ```mkdir -p /data/db```. Also remember to ```chmod``` this directory to give the active user permission to read and write. This is documented in the official docs linked in step 4. To start the process on OSX or Linux, type ```mongod```, possibly with `sudo`. 
+5. Install Rserve. If on Windows, you can simply run an R shell by typing `R` in the PowerShell, and using R's built in package manager to do so. Simply type `install.packages("Rserve")`. This method may work on OSX and Linux systems as well, but a guaranteed method is to build and install Rserve from source; see [instructions](https://rforge.net/Rserve/doc.html#inst).
 
-6. Install R. Again, OSX users can use Homebrew, else consult the official [R docs](https://www.r-project.org/). Building from source is OK. If not already, add the path to R to your system PATH.
-
-7. Install Rserve. If on Windows, you can simply run an R shell by typing `R` in the PowerShell, and using R's built in package manager to do so. Simply type `install.packages("Rserve")`. This method may work on OSX and Linux systems as well, but a guaranteed method is to build and install Rserve from source; see [instructions](https://rforge.net/Rserve/doc.html#inst).
-
-8. Run an Rserve server process. Rserve bypasses the single-threaded limitation of R by exposing R as a TCP service. This way, multiple "servers" can exist and you can use any of them to run arbitrary R commands. Open a R shell if you have not already (type `R` in terminal), and run:
+6. Run an Rserve server process. Rserve bypasses the single-threaded limitation of R by exposing R as a TCP service. This way, multiple "servers" can exist and you can use any of them to run arbitrary R commands. Open a R shell if you have not already (type `R` in terminal), and run:
 
     ```bash
 library(Rserve)
