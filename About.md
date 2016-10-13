@@ -4,9 +4,9 @@ Metaprot is an online platform for the analysis and visualization of large, time
 
 ## Technologies used:
 * Spring Boot
-* MongoDB (soon to be DynamoDB)
-* Rserve 
+* AWS Java SDK for S3 and DynamoDB
+* R/Rserve 
 * Maven
 * Thymeleaf
 * D3.js (for plotting)
-* R/Rserve
+* AWS JavaScript SDK for S3 and Cognito
