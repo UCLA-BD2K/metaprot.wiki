@@ -1,5 +1,19 @@
 # Implementation deatils
 
+##DynamoDBClient
+
+###Overview:
+DynamoDBClient (DDBC) provides methods to upload larger items to AWS DyanoDB. The current implementation affords uploading items of any size (theoretically unbounded), by chunking the item into 400KB chunks.
+
+An average flow of events when using DDBC is as follows:
+* A call is made to upload a record to DynamoDB. 
+* DDBC, which is given the file size and the content as a String, begins to iteratively break the data into a byte array to send upstream to AWS. The length of said array is never larger than 400KB, which is the official limit of DynamoDB. 
+* The byte array effectively represents a String representation of the data (i.e. using jackson-* libraries).
+* There are 2 keys in play, a partition and sort key. The chunks are stored in a separate chunk table, with a composite primary key consisting of both the partition and sort key. The partition key is the token, and the sort key indicates what position the series of bytes belongs to in the original non-chunked item.
+* On finish, a status is returned to the caller which includes the total number of chunks uploaded to Dynamo.
+* One last upload is made to the main metaprot-task table, which effectively acts as a manifest record. This record contains the same token used in the composite key of the chunk, and details information such as: timestamp, number of chunks, and original filename uploaded.
+* When data is to be retrieved, DDBC exposes a method to retrieve the String content (and any additional chunks needed). The return of this function should match exactly the input in step 1. The logic behind leaving them as a String representation is so that any arbitrary data type can be uploaded and retrieved, as long as it can be reasonably marshalled/unmarshalled into some String representation by the caller.
+
 ##Metabolite Analysis (MA)
 
 ###Overview:
