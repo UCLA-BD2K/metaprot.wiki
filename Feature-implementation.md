@@ -16,12 +16,12 @@ An average flow of events when using DDBC is as follows:
 
 ##Client-side file upload
 ###Overview
-There is a file uploader JavaScript module written and used originally for Copakb (however has no internal dependencies on that project). The file, S3Uploader.js exposes the S3Uploader module with functions to upload files in chunks (with optional parallelism) directly to Amazon S3. Temporary user credentials retrieved via AWS Cognito give the users the right to upload to files to specific locations of the appropriate bucket. 
+There is a file uploader JavaScript module written and used originally for Copakb (however has no internal dependencies on that project). The file, S3Uploader.js, exposes the S3Uploader module with functions to upload files in chunks (with optional parallelism) directly to Amazon S3. Temporary user credentials retrieved via AWS Cognito give the users the right to upload to files to specific locations of the appropriate bucket. 
 
 Thus flow is as follows:
-*User attempts to retrieve temporary credentials from Cognito 
-*Users then load their files in memory using the FileController module (found in S3Uploader.js) 
-*Users then upload their files directly to the S3 bucket associated with Metaprot.
+* User attempts to retrieve temporary credentials from Cognito 
+* Users then load their files in memory using the FileController module (found in S3Uploader.js) 
+* Users then upload their files directly to the S3 bucket associated with Metaprot.
 
 ##Metabolite Analysis (MA)
 
