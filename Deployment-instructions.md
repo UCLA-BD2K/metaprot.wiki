@@ -27,6 +27,9 @@ You must have a Maven profile configuration with the correct value set for the `
       app.r.script.location=@r-script-location@
       ```
 
+* analytics.js
+Set the appropriate Google Analytics tracking code for production (if necessary) to accurately keep track of site traffic.
+
 * ebextensions
 Check your project for a directory at src/main/resources/ebextensions. If it exists then you are set, else ask one of the developers for a local copy.
 
