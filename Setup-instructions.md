@@ -16,7 +16,7 @@ Steps:
 
 1. Create/modify an `application.properties` file at `src/main/resources/application.properties`. Fields must include at least: 
 
-    ```bash
+```bash
 server.port=...
 
 aws.access.key=...
@@ -36,7 +36,7 @@ app.r.script.location=@r-script-location@
 
 5. Run an Rserve server process. Rserve bypasses the single-threaded limitation of R by exposing R as a TCP service. This way, multiple "servers" can exist and you can use any of them to run arbitrary R commands. Open a R shell if you have not already (type `R` in terminal), and run:
 
-    ```bash
+```bash
 library(Rserve)
 Rserve(args="--no-save --RS-port <port>")
 ```
