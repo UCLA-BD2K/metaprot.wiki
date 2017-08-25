@@ -1,4 +1,4 @@
-# Setting up Metaprot locally
+# Setting up MetProt locally
 
 ## Step-by-step instructions
 
