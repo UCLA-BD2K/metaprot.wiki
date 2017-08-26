@@ -21,7 +21,7 @@ Before deploying a new application to Elastic beanstalk (ELB), there are a numbe
 Set the appropriate Google Analytics tracking code for production (if necessary) to accurately keep track of site traffic.
 
 * ebextensions
-Check your project for a directory at src/main/resources/ebextensions. If it exists then you are set, else ask one of the developers for a local copy.
+Check your project for a directory at src/main/resources/ebextensions. If it exists then you are set, else ask a local developer for a copy or retrieve it from one of the previously deployed packages on AWS Elastic Beanstalk.
 
 ***
 
