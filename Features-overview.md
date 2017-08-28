@@ -15,8 +15,8 @@ See: [implementation details](https://github.com/UCLA-BD2K/metaprot/wiki/Feature
 ***
 
 ## Temporal Pattern Recognition Analysis 
-The Temporal Pattern Recognition Analysis tool also allows users to upload time-series data with metabolite/protein abundance ratios that can have multiple replicates. It clusters this data on the basis of trends seen in the abundance ratios and lets the user visualize these clusters using interactive graphs and tables. 
+The Temporal Pattern Recognition Analysis tool also allows users to upload time-series data with metabolite/protein abundance ratios that can have multiple replicates. The data is grouped by timepoints and a boxplot is created for each timepoint. A bolded boxplot indicates a statistically significant change had occurred from the previous timepoint to this timepoint. In addition, each strain has a path line to help visualize any trends in changing abundance values across timepoints.
 
-It also allows for users to input metabolites that are seen in multiple strains and allows them to plot the trends for each strain and replicate simultaneously. 
+One plot for a particular metabolite is shown at a time, but a searchable dropdown selection allows you to view the plots for other metabolites as well.
 
 See [implementation details](https://github.com/UCLA-BD2K/metaprot/wiki/Feature-implementation#temporal-pattern-recognition-analysis)
