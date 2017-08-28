@@ -3,6 +3,7 @@
 Metaprot is an online platform for the analysis and visualization of large, time-series data.
 
 ## Technologies used:
+* React.js and Redux
 * Spring Boot
 * AWS Java SDK for S3 and DynamoDB
 * R/Rserve 
