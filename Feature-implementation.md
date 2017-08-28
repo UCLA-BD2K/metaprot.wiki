@@ -1,8 +1,8 @@
-# Implementation deatils
+# Implementation details
 
-##DynamoDBClient
+## DynamoDBClient
 
-###Overview:
+### Overview:
 DynamoDBClient (DDBC) provides methods to upload larger items to AWS DyanoDB. The current implementation affords uploading items of any size (theoretically unbounded), by chunking the item into 400KB chunks.
 
 An average flow of events when using DDBC is as follows:
@@ -14,8 +14,8 @@ An average flow of events when using DDBC is as follows:
 * One last upload is made to the main metaprot-task table, which effectively acts as a manifest record. This record contains the same token used in the composite key of the chunk, and details information such as: timestamp, number of chunks, and original filename uploaded.
 * When data is to be retrieved, DDBC exposes a method to retrieve the String content (and any additional chunks needed). The return of this function should match exactly the input in step 1. The logic behind leaving them as a String representation is so that any arbitrary data type can be uploaded and retrieved, as long as it can be reasonably marshalled/unmarshalled into some String representation by the caller.
 
-##Client-side file upload
-###Overview
+## Client-side file upload
+### Overview
 There is a file uploader JavaScript module written and used originally for Copakb (however has no internal dependencies on that project). The file, S3Uploader.js, exposes the S3Uploader module with functions to upload files in chunks (with optional parallelism) directly to Amazon S3. Temporary user credentials retrieved via AWS Cognito give the users the right to upload to files to specific locations of the appropriate bucket. 
 
 Thus flow is as follows:
@@ -23,9 +23,9 @@ Thus flow is as follows:
 * Users then load their files in memory using the FileController module (found in S3Uploader.js). 
 * Users then upload their files directly to the S3 bucket associated with Metaprot.
 
-##Metabolite Analysis (MA)
+## Metabolite Analysis (MA)
 
-###Overview:
+### Overview:
 MA uses both REST and web controllers. REST controllers exist to begin analysis, whereas the web controllers exist to display HTML results of the analysis. As with Pattern recognition, a user is expected to have uploaded a file (and selected their desired levels of pre-processing) at an earlier step. 
 
 Here is a breakdown of the expected interaction with the MA feature, as well as high level details of the business logic:
@@ -41,9 +41,9 @@ Here is a breakdown of the expected interaction with the MA feature, as well as 
 
 ***
 
-##Temporal Pattern Recognition Analysis
+## Temporal Pattern Recognition Analysis
 
-###Overview
+### Overview
 Temporal Pattern Recognition Analysis also uses both REST and web controllers. REST controllers exist to begin analysis, whereas the web controllers exist to display HTML results of the analysis. It is assumed that a file was uploaded at an earlier step, and has undergone all pre-processing specified by the user.
 
 Here is a breakdown of the expected interaction with the Temporal Pattern Recognition feature, as well as high level details of the business logic:
