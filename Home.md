@@ -1,4 +1,4 @@
-# Metaprot Wiki
+# MetProt Wiki
 
 Table of contents
 
