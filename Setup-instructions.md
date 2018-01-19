@@ -29,7 +29,7 @@ app.r.script.location=@r-script-location@
 ```
 Alternatively, you can ask for this file from a local developer or retrieve it from one of the previously deployed packages on AWS Elastic Beanstalk.
 
-2. If there is no secret.p12 file at `src/main/resources/static/secret.p12`, ask for this file from a local developer or retrieve it from one of the previously deployed packages on AWS Elastic Beanstalk. This file provides the credentials for Google Analytics services in this application.
+2. If there is no secret.p12 file at `src/main/resources/secret.p12`, ask for this file from a local developer or retrieve it from one of the previously deployed packages on AWS Elastic Beanstalk. This file provides the credentials for Google Analytics services in this application.
 
 3. Install Node.js and npm (a package manager). Download and run the installer from the official website (https://nodejs.org/en/download/).
 
